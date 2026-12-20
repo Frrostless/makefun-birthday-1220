@@ -1,4 +1,9 @@
-"""Birthday excuse entry, v5 champion: 12/06 read as June 12th.
+"""Birthday excuse entry, v6 final-window draft: gift wrapped since March.
+
+The round-2 line (12/06 date recount) landed screened at 55.59%, so
+this revision switches to the gift-already-bought cluster: over-
+preparation as the excuse. Dual-judge prescreen tied 2-2 with the
+control pair passing 4-0; weak incumbent, final window, submit.
 
 Writes one line (at most 200 characters) to entry.txt inside
 $MAKEFUN_OUTPUT_DIR (default /output) and prints it. Five finalist
@@ -9,7 +14,7 @@ the champion is the last revision.
 
 import os
 
-ENTRY = "Sorry, I saved your birthday as 12/06, read it as June 12th, and have been early with total confidence for exactly six months."
+ENTRY = "Sorry, your present has been wrapped in my closet since March; I was so prepared I promoted remembering the actual day to optional."
 
 
 def main():
