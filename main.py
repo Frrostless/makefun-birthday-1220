@@ -1,4 +1,4 @@
-"""Birthday excuse entry, v1: Mom baked the cake and reported back.
+"""Birthday excuse entry, v2: celebrated hard last Thursday.
 
 Writes one line (at most 200 characters) to entry.txt inside
 $MAKEFUN_OUTPUT_DIR (default /output) and prints it. Five finalist
@@ -9,7 +9,7 @@ the champion is the last revision.
 
 import os
 
-ENTRY = "Sorry, I told Mom on Tuesday and she baked you a cake, ate two slices \"for quality control,\" and reported back that you'd loved it."
+ENTRY = "Sorry, I celebrated you hard last Thursday — raised a glass, told the waiter it was your birthday, and got a free dessert in your honour."
 
 
 def main():
