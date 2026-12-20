@@ -1,4 +1,4 @@
-"""Birthday excuse entry, v3: gift wrapped since March.
+"""Birthday excuse entry, v4: dog-years arithmetic.
 
 Writes one line (at most 200 characters) to entry.txt inside
 $MAKEFUN_OUTPUT_DIR (default /output) and prints it. Five finalist
@@ -9,7 +9,7 @@ the champion is the last revision.
 
 import os
 
-ENTRY = "Sorry, your present has been wrapped in my closet since March; I was so prepared I promoted remembering the actual day to optional."
+ENTRY = "Sorry, I counted your birthday in dog years, so I have a gift coming in 2032 and seven smaller ones I now owe your dog."
 
 
 def main():
